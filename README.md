@@ -23,7 +23,27 @@ This project investigates key data patterns through two main analyses:
 - **Limitation**: The analysis relies entirely on pre-filtered sample datasets, which may not capture broader external variables or wider population trends.
 
 ## 5. Instructions for running the analysis
-1. Ensure you have Python, Jupyter Notebook, and necessary libraries installed (`pandas`, `matplotlib`, `seaborn`).
-2. Place the dataset files in the designated folder structure (e.g., `../Datasets/`).
-3. Open the Jupyter Notebook file (`.ipynb`) in your environment.
-4. Run all code cells sequentially from top to bottom to regenerate the data processing steps and visualizations.
+
+Tested with Python 3.14 and the package versions in [requirements.txt](requirements.txt).
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m notebook
+```
+
+On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`.
+In Jupyter, open a notebook below and run its cells in order. Each notebook reads the
+CSV bundled in its own directory.
+
+- [Activity 7.01](practice01/Activity%207.01/mc664840_Activity7.01.ipynb) uses `flight_details.csv`.
+- [Exercise 7.01](practice01/Exercise%207.01/mc664840_Exercise7.01.ipynb) uses `iq_scores.csv`.
+- [Exercise 7.02](practice01/Exercise%207.02/mc664840_Exercise7.02.ipynb) uses `northern_surface_temperature.csv`.
+
+The Python cells in all three notebooks were checked with the bundled CSV files.
+
+## 6. Visualization previews
+
+[Monthly flight passengers, 1949–1960](practice01/Activity%207.01/flight_passengers.png) ·
+[Northern surface temperature anomalies](practice01/Exercise%207.02/temperature_change.png)
